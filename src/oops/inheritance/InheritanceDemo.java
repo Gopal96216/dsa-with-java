@@ -2,8 +2,8 @@ package oops.inheritance;
 
 public class InheritanceDemo {
     public static void main(String args[]) {
-//        Fish shark = new Fish();
-//        shark.eat();
+       Fish shark = new Fish();
+       shark.eat();
 //        Dog doggy = new Dog();
 //        doggy.eat();
 //        doggy.breath();

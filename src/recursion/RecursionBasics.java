@@ -22,12 +22,12 @@ public class RecursionBasics {
     }
 
     // Find factorial of n.
-    public static int factorial(int n) {
+    public static int factorial(int n) { 
         if (n == 0) {
             return 1;
         }
         int fnm1 = factorial(n - 1);
-        int fn = n * factorial(n - 1);
+        int fn = n * fnm1;
         return fn;
     }
 
@@ -101,7 +101,7 @@ public class RecursionBasics {
         int n = 10;
 //        printDec(n);
 //        printInc(n);
-//        System.out.println(factorial(5));
+       System.out.println(factorial(5));
 //        System.out.println(calcSum(5));
 //        System.out.println(fib(n));
         int arr[] = {1, 3, 5, 6, 7, 5, 8};
@@ -109,7 +109,7 @@ public class RecursionBasics {
         int key = 5;
 //        System.out.println(firstOcurrence(arr, key, 0));
 //        System.out.println(lastOcurrence(arr, key, 0));
-        System.out.println(power(2, 10));
+        // System.out.println(power(2, 10));
     }
 }
 

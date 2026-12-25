@@ -10,6 +10,6 @@ public class ProductByInput {
         System.out.print("Enter the second number: ");
         int num2 = sc.nextInt();
         int product = num1 * num2;
-        System.out.print("The multiplication of above two numbers is: " + product);
+        System.out.print("The multiplication of above two numbers is = " + product);
     }
 }
